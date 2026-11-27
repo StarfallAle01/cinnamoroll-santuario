@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "Cinnamoroll · Un santuario en las nubes",
+  "world": "cielo de mediodía, vidrio perlado, vichy azul, coquette de domingo",
+  "tokens": {
+    "color": {
+      "sky0": "#fdfdff",
+      "sky1": "#f4faff",
+      "sky2": "#e6f2ff",
+      "sky3": "#d5eaff",
+      "sky4": "#b3d9ff",
+      "blue": "#8ac5ef",
+      "blueDeep": "#3e7ba7",
+      "ink": "#3b5873",
+      "inkSoft": "#557089",
+      "blush": "#ffd1dc",
+      "blushDeep": "#d98ca4",
+      "pearl": "#fffdf8",
+      "line": "rgba(109,155,190,.22)"
+    },
+    "font": {
+      "body": "Quicksand, Segoe UI, system-ui, sans-serif",
+      "script": "Caveat, Segoe Script, cursive"
+    },
+    "radius": {
+      "card": "28px",
+      "pill": "999px",
+      "large": "36px"
+    },
+    "motion": {
+      "easeOut": "cubic-bezier(.23,1,.32,1)",
+      "easeInOut": "cubic-bezier(.77,0,.175,1)",
+      "easeSoft": "cubic-bezier(.32,.72,0,1)",
+      "heroFloat": "7.6s",
+      "starMoteLimitDesktop": 42,
+      "starMoteLimitMobile": 26
+    },
+    "breakpoints": {
+      "navWrap": "760px",
+      "galleryGrid": "880px",
+      "bentoStack": "820px",
+      "bentoWide": "900px"
+    }
+  },
+  "artifacts": [
+    "index.html",
+    "css/styles.css",
+    "js/main.js"
+  ],
+  "provenance": {
+    "character": "GalleryPNG / Sanrio fan art (non-commercial fan page)",
+    "interfaceIllustration": "original SVG",
+    "fonts": "Google Fonts, SIL OFL"
+  }
+}
